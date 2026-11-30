@@ -1,6 +1,6 @@
 # hpgp_plasmids_code
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24660800.svg)](https://doi.org/10.5281/zenodo.24660800)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24697324.svg)](https://doi.org/10.5281/zenodo.24697324)
 
 Code and input data for the manuscript *Extensive analysis of plasmids across worldwide
 Helicobacter pylori strains reveals insights into plasmid biology in a bacterium that has
@@ -42,7 +42,7 @@ Scripts were tested with R 4.2.3 and ggplot2 3.5.2 (ggplot2 >= 3.5.0 is required
 
 ## Citation
 
-Software archive: [10.5281/zenodo.24660800](https://doi.org/10.5281/zenodo.24660800).
+Software archive: [10.5281/zenodo.24697324](https://doi.org/10.5281/zenodo.24697324).
 
 See `CITATION.cff` for author and citation metadata.
 
