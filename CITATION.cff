@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: "Code for: Extensive analysis of plasmids across worldwide Helicobacter pylori strains reveals insights into plasmid biology in a bacterium that has coevolved with humans since ancient times"
+message: "If you use this code, please cite the associated publication."
+type: software
+authors:
+  - family-names: Torres
+    given-names: Roberto C.
+  - family-names: Wang
+    given-names: Difei
+  - family-names: Meléndez-Sánchez
+    given-names: Daniela
+  - family-names: Luo
+    given-names: Wen
+  - family-names: Jones
+    given-names: Kristie
+  - family-names: Teferi
+    given-names: Kedest
+  - family-names: López-Luis
+    given-names: Mario Ángel
+  - family-names: Cherry
+    given-names: Joshua L.
+  - family-names: Falush
+    given-names: Daniel
+  - family-names: Dekker
+    given-names: John P.
+  - family-names: Rabkin
+    given-names: Charles S.
+  - family-names: Torres
+    given-names: Javier
+  - family-names: Camargo
+    given-names: M. Constanza
+license: MIT
+repository-code: "https://github.com/BioinfoLab-UIMEIP/hpgp_plasmids_code"
+doi: "10.5281/zenodo.24660800"

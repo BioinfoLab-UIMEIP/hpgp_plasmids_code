@@ -1,0 +1,140 @@
+Chromosome	Plasmid	Log2OR	MinusLog10P	Interaction	Direction	Number
+23S rRNA methyltransferase	Fic/DOC	-1.3568	3.0597	Mutual Exclusion	Chromosome > plasmid	NA
+ABC_HP1466	Fic/DOC	-1.9738	4.9802	Mutual Exclusion	Chromosome > plasmid	8
+ABC_HP1464	MFS transporter	-2.5361	6.6281	Mutual Exclusion	Chromosome > plasmid	NA
+ABC_HP1464	mob_a	-1.745	3.1437	Mutual Exclusion	Chromosome > plasmid	NA
+ABC_HP1464	mob_b	-1.75	3.4741	Mutual Exclusion	Chromosome > plasmid	NA
+ABC_HP1464	rep_a	-1.6272	4.5508	Mutual Exclusion	Chromosome < plasmid	31
+ABC_HP1464	Fic/DOC	-3.84	15.5248	Mutual Exclusion	Chromosome > plasmid	NA
+ABC_HP1464	ThiF family	-1.8127	4.8218	Mutual Exclusion	Chromosome > plasmid	11
+argS	rep_a	-1.7605	5.0027	Mutual Exclusion	Chromosome < plasmid	23
+aroB	rep_a	-1.4419	3.398	Mutual Exclusion	Chromosome < plasmid	NA
+cag5	rep_a	-1.4901	4.6619	Mutual Exclusion	Chromosome < plasmid	NA
+cagA	rep_a	-1.6082	3.6904	Mutual Exclusion	Chromosome < plasmid	NA
+cagD	rep_a	-1.8807	4.9201	Mutual Exclusion	Chromosome < plasmid	NA
+cagS	rep_a	-1.5582	4.9939	Mutual Exclusion	Chromosome < plasmid	NA
+cagV	rep_a	-1.4466	3.4017	Mutual Exclusion	Chromosome > plasmid	NA
+cagW	rep_a	-1.5504	3.7593	Mutual Exclusion	Chromosome > plasmid	NA
+comH	rep_a	-1.3021	3.203	Mutual Exclusion	Chromosome < plasmid	NA
+copA	mob_a	-1.7704	3.0333	Mutual Exclusion	Chromosome > plasmid	NA
+copA	mob_b	-1.9272	4.2429	Mutual Exclusion	Chromosome > plasmid	16
+copA	rep_a	1.2682	3.531	Co-occurrence	None	NA
+cstA	rep_a	-1.194	3.2576	Mutual Exclusion	Chromosome < plasmid	NA
+dnaB	rep_a	1.2925	3.9539	Co-occurrence	None	NA
+fabL	rep_a	-2.0996	5.6468	Mutual Exclusion	Chromosome < plasmid	21
+fixS	mob_b	-1.7727	3.8035	Mutual Exclusion	Chromosome > plasmid	NA
+fixS	RM system	-1.7345	3.1695	Mutual Exclusion	Chromosome > plasmid	NA
+fixS	rep_a	1.3559	3.9424	Co-occurrence	None	NA
+fixS	Fic/DOC	-2.6456	10.8794	Mutual Exclusion	Chromosome > plasmid	NA
+flgE	mob_b	-1.6016	3.1598	Mutual Exclusion	Chromosome > plasmid	NA
+flgE	rep_a	-1.1803	3.4856	Mutual Exclusion	Chromosome < plasmid	NA
+flgL	Fic/DOC	-1.8093	5.5812	Mutual Exclusion	Chromosome > plasmid	2
+frdA	rep_a	-1.1848	3.4097	Mutual Exclusion	None	NA
+frdA	Fic/DOC	-1.4448	4.7895	Mutual Exclusion	Chromosome > plasmid	12
+frdA	Fic/DOC 2	-1.3749	3.6224	Mutual Exclusion	Chromosome > plasmid	NA
+frpB	mob_b	-1.9663	4.4106	Mutual Exclusion	Chromosome > plasmid	13
+frpB	rep_a	1.7124	6.1794	Co-occurrence	None	NA
+frpB	Fic/DOC	-1.9882	6.6281	Mutual Exclusion	Chromosome > plasmid	NA
+ftsA	MFS transporter	-1.6826	3.4711	Mutual Exclusion	Chromosome > plasmid	NA
+ftsA	rep_a	1.5434	5.3465	Co-occurrence	None	NA
+ftsA	Fic/DOC	-2.7386	11.4196	Mutual Exclusion	Chromosome > plasmid	NA
+glpC	rep_a	-1.4158	4.6093	Mutual Exclusion	Chromosome < plasmid	28
+gpmI	rep_a	-1.4288	3.618	Mutual Exclusion	Chromosome < plasmid	NA
+valS	MFS transporter	-1.7757	3.3646	Mutual Exclusion	Chromosome > plasmid	NA
+valS	mob_a	-2.2578	4.2984	Mutual Exclusion	Chromosome > plasmid	15
+valS	Fic/DOC	-3.83	14.8981	Mutual Exclusion	Chromosome > plasmid	NA
+HP0018	rep_a	1.3565	4.357	Co-occurrence	None	NA
+HP0018	Fic/DOC	-2.8741	12.2931	Mutual Exclusion	Chromosome > plasmid	NA
+cvpA	rep_a	-1.5966	4.5957	Mutual Exclusion	Chromosome < plasmid	29
+HP0190	rep_a	1.1956	3.3347	Co-occurrence	None	NA
+tpiA	Fic/DOC	-2.1411	7.1713	Mutual Exclusion	Chromosome > plasmid	NA
+HP0204	rep_a	-1.2872	3.9437	Mutual Exclusion	Chromosome < plasmid	NA
+HP0222	Fic/DOC	-1.8218	5.7306	Mutual Exclusion	Chromosome > plasmid	1
+HP0271	rep_a	-1.5546	3.2891	Mutual Exclusion	Chromosome < plasmid	NA
+HP0280	rep_a	-1.4895	3.0623	Mutual Exclusion	Chromosome < plasmid	NA
+HP0326	rep_a	-1.49	3.3766	Mutual Exclusion	Chromosome < plasmid	NA
+HP0358	rep_a	-1.4086	3.4058	Mutual Exclusion	Chromosome < plasmid	NA
+hpaA	rep_a	-1.6592	4.4197	Mutual Exclusion	Chromosome < plasmid	34
+HP0422	mob_b	-1.6241	3.4279	Mutual Exclusion	Chromosome > plasmid	NA
+Na-Cl-dep transporter	rep_a	-1.5707	4.9794	Mutual Exclusion	Chromosome < plasmid	25
+HP0558	rep_a	-1.2144	3.5296	Mutual Exclusion	Chromosome < plasmid	NA
+AI-2E	rep_a	-1.6578	4.1011	Mutual Exclusion	Chromosome < plasmid	38
+HP0672	rep_a	1.4381	3.2343	Co-occurrence	None	NA
+HP0672	ThiF family	-1.2485	3.0265	Mutual Exclusion	Chromosome > plasmid	NA
+feoB	rep_a	-1.7734	4.4622	Mutual Exclusion	Chromosome < plasmid	33
+SCFAs	MFS transporter	-2.0892	4.9124	Mutual Exclusion	Chromosome > plasmid	10
+SCFAs	rep_a	-1.213	3.1738	Mutual Exclusion	Chromosome < plasmid	NA
+SCFAs	Fic/DOC	-2.4115	9.4181	Mutual Exclusion	Chromosome > plasmid	NA
+ppGpp	MFS transporter	-1.8291	3.8808	Mutual Exclusion	Chromosome > plasmid	NA
+ppGpp	Fic/DOC	-2.5549	7.911	Mutual Exclusion	Chromosome > plasmid	NA
+CysRS	rep_a	-1.4826	4.7937	Mutual Exclusion	Chromosome < plasmid	27
+Hypothetical_HP0948	rep_a	-1.9578	5.9377	Mutual Exclusion	Chromosome < plasmid	20
+HP1117	rep_a	-1.5128	3.9024	Mutual Exclusion	Chromosome < plasmid	NA
+NCS2	mob_b	-1.482	3.0399	Mutual Exclusion	Chromosome > plasmid	NA
+NCS2	rep_a	1.3007	4.0551	Co-occurrence	None	NA
+NCS2	ThiF family	-1.4904	3.8598	Mutual Exclusion	Chromosome > plasmid	NA
+rpoC2	Fic/DOC	-2.5341	7.8248	Mutual Exclusion	Chromosome > plasmid	NA
+HP1235	rep_a	-1.213	3.1738	Mutual Exclusion	Chromosome < plasmid	NA
+HP1242	rep_a	-1.4729	3.8183	Mutual Exclusion	Chromosome < plasmid	NA
+HP1349	rep_a	-1.3728	3.0282	Mutual Exclusion	Chromosome < plasmid	NA
+HP1470	rep_a	-1.4668	3.7001	Mutual Exclusion	Chromosome < plasmid	NA
+HP1492	rep_a	-1.386	3.217	Mutual Exclusion	Chromosome < plasmid	NA
+hemH	rep_a	-1.6224	4.5606	Mutual Exclusion	Chromosome < plasmid	30
+hldE	rep_a	1.337	3.4017	Co-occurrence	None	NA
+hypothetical	rep_a	-1.9598	6.7656	Mutual Exclusion	Chromosome < plasmid	NA
+Intergenic	RM system	-1.8053	3.3689	Mutual Exclusion	Chromosome > plasmid	NA
+lysC	rep_a	-1.9529	6.1943	Mutual Exclusion	Chromosome < plasmid	NA
+mmpA	rep_a	-1.3836	4.3748	Mutual Exclusion	Chromosome < plasmid	36
+mpr	Fic/DOC	-2.1808	7.8483	Mutual Exclusion	Chromosome > plasmid	NA
+mpr	ThiF family	-1.729	4.9502	Mutual Exclusion	Chromosome > plasmid	9
+msbA	rep_a	-1.4886	3.1811	Mutual Exclusion	Chromosome < plasmid	NA
+mutS	rep_a	-1.09	3.0123	Mutual Exclusion	Chromosome < plasmid	NA
+nccB	rep_a	-1.8881	4.9843	Mutual Exclusion	Chromosome < plasmid	24
+pabB	rep_a	-1.5488	4.3819	Mutual Exclusion	Chromosome < plasmid	35
+pcrA	rep_a	1.0745	3.0809	Co-occurrence	None	NA
+pcrA	Fic/DOC	-1.7658	5.2707	Mutual Exclusion	Chromosome > plasmid	6
+pgl	rep_a	-1.7069	3.0949	Mutual Exclusion	Chromosome < plasmid	NA
+plfA	MFS transporter	-2.2841	5.558	Mutual Exclusion	Chromosome > plasmid	3
+plfA	mob_a	-2.1865	4.357	Mutual Exclusion	Chromosome > plasmid	14
+plfA	mob_b	-2.2082	5.3581	Mutual Exclusion	Chromosome > plasmid	5
+plfA	RM system	-1.8405	3.3689	Mutual Exclusion	Chromosome > plasmid	NA
+plfA	rep_a	1.1472	3.0087	Co-occurrence	None	NA
+plfA	Fic/DOC	-2.9477	12.8936	Mutual Exclusion	Chromosome > plasmid	NA
+plfA	ThiF family	-1.333	3.0578	Mutual Exclusion	Chromosome > plasmid	NA
+prrB	rep_a	-1.7139	3.5482	Mutual Exclusion	Chromosome < plasmid	NA
+putA	rep_a	-1.6118	3.5871	Mutual Exclusion	Chromosome < plasmid	NA
+queC	rep_a	1.4755	3.5971	Co-occurrence	None	NA
+recJ	MFS transporter	-1.7723	3.7239	Mutual Exclusion	Chromosome > plasmid	NA
+recJ	rep_a	-1.5246	4.4669	Mutual Exclusion	Chromosome < plasmid	32
+recJ	Fic/DOC	-2.3203	8.6693	Mutual Exclusion	Chromosome > plasmid	NA
+recJ	ThiF family	-1.3476	3.3097	Mutual Exclusion	Chromosome > plasmid	NA
+recO	MFS transporter	-1.6083	3.3378	Mutual Exclusion	Chromosome > plasmid	NA
+recO	mob_b	-1.7907	4.1402	Mutual Exclusion	Chromosome > plasmid	18
+recO	Fic/DOC	-2.1723	7.939	Mutual Exclusion	Chromosome > plasmid	NA
+rlpA	rep_a	-1.4268	3.0169	Mutual Exclusion	Chromosome < plasmid	NA
+Succinyl-CoA	rep_a	-1.2331	3.5776	Mutual Exclusion	Chromosome < plasmid	NA
+surA	rep_a	-1.2204	3.4518	Mutual Exclusion	Chromosome < plasmid	NA
+thrS	rep_a	1.1876	3.4897	Co-occurrence	None	NA
+tolB	rep_a	-1.3626	3.349	Mutual Exclusion	Chromosome < plasmid	NA
+trpA	rep_a	-1.4419	3.398	Mutual Exclusion	Chromosome < plasmid	NA
+trpB	rep_a	-2.0234	4.8904	Mutual Exclusion	Chromosome < plasmid	26
+typA	rep_a	-1.8146	4.1915	Mutual Exclusion	Chromosome < plasmid	37
+ureB	rep_a	-1.3411	4.0014	Mutual Exclusion	Chromosome < plasmid	39
+uvrD	rep_a	-1.7913	6.2358	Mutual Exclusion	Chromosome < plasmid	NA
+vacA	rep_a	-1.4268	3.0169	Mutual Exclusion	Chromosome < plasmid	NA
+ygiC	rep_a	-1.1947	3.0071	Mutual Exclusion	Chromosome < plasmid	NA
+ynaI	rep_a	-1.5629	5.1863	Mutual Exclusion	Chromosome < plasmid	22
+aroH	rep_a	-1.5476	3.4752	Mutual Exclusion	Chromosome < plasmid	NA
+asd	rep_a	-1.4086	3.4058	Mutual Exclusion	Chromosome < plasmid	NA
+fba	rep_a	-1.5246	3.7376	Mutual Exclusion	Chromosome > plasmid	NA
+lpxB	MFS transporter	-1.9551	4.1002	Mutual Exclusion	Chromosome > plasmid	19
+lpxB	mob_a	-1.7281	3.0088	Mutual Exclusion	Chromosome > plasmid	NA
+lpxB	mob_b	-2.1735	5.053	Mutual Exclusion	Chromosome > plasmid	7
+lpxB	RM system	-1.7281	3.0088	Mutual Exclusion	Chromosome > plasmid	NA
+lpxB	rep_a	1.2431	3.2764	Co-occurrence	None	NA
+lpxB	Fic/DOC	-2.5919	7.9479	Mutual Exclusion	Chromosome > plasmid	NA
+lpxB	ThiF family	-1.9166	5.3641	Mutual Exclusion	Chromosome > plasmid	4
+membrane_HP0151	rep_a	-1.4268	3.0169	Mutual Exclusion	Chromosome < plasmid	NA
+murB	rep_a	-1.8544	3.4818	Mutual Exclusion	Chromosome < plasmid	NA
+ndhD1	rep_a	-1.6625	4.0014	Mutual Exclusion	Chromosome < plasmid	40
+vacA autotransporter	rep_a	-1.5981	4.151	Mutual Exclusion	Chromosome > plasmid	17

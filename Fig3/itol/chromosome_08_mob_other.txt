@@ -1,0 +1,87 @@
+DATASET_COLORSTRIP
+SEPARATOR TAB
+DATASET_LABEL	mob other
+COLOR	#000000
+COLOR_BRANCHES	0
+STRIP_WIDTH	30
+MARGIN	0
+BORDER_WIDTH	0
+LEGEND_TITLE	mob other
+LEGEND_SHAPES	1
+LEGEND_COLORS	#C4D6E5
+LEGEND_LABELS	mob other
+DATA
+HpGP-SWT-012	#C4D6E5	mob other
+HpGP-COL-002	#C4D6E5	mob other
+HpGP-POR-009	#C4D6E5	mob other
+HpGP-ARG-005	#C4D6E5	mob other
+HpGP-SPA-414	#C4D6E5	mob other
+HpGP-SPA-105	#C4D6E5	mob other
+HpGP-COL-202	#C4D6E5	mob other
+HpGP-COL-201	#C4D6E5	mob other
+HpGP-COL-105	#C4D6E5	mob other
+HpGP-SPA-006	#C4D6E5	mob other
+HpGP-CHI-016	#C4D6E5	mob other
+HpGP-CHI-002	#C4D6E5	mob other
+HpGP-CHI-103	#C4D6E5	mob other
+HpGP-CHI-210	#C4D6E5	mob other
+HpGP-CHI-006	#C4D6E5	mob other
+HpGP-CHI-126	#C4D6E5	mob other
+HpGP-SPA-407	#C4D6E5	mob other
+HpGP-POR-013	#C4D6E5	mob other
+HpGP-CRI-006	#C4D6E5	mob other
+HpGP-MEX-040	#C4D6E5	mob other
+HpGP-FRA-017	#C4D6E5	mob other
+HpGP-FRA-020	#C4D6E5	mob other
+HpGP-FRA-001	#C4D6E5	mob other
+HpGP-COL-112	#C4D6E5	mob other
+HpGP-MEX-024	#C4D6E5	mob other
+HpGP-CRI-005	#C4D6E5	mob other
+HpGP-MEX-032	#C4D6E5	mob other
+HpGP-COL-104	#C4D6E5	mob other
+HpGP-CHI-125	#C4D6E5	mob other
+HpGP-PER-114	#C4D6E5	mob other
+HpGP-COL-121	#C4D6E5	mob other
+HpGP-ZAF-010	#C4D6E5	mob other
+HpGP-CAN-002	#C4D6E5	mob other
+HpGP-CAN-012	#C4D6E5	mob other
+HpGP-USA-435	#C4D6E5	mob other
+HpGP-ISR-009	#C4D6E5	mob other
+HpGP-COL-310	#C4D6E5	mob other
+HpGP-COL-305	#C4D6E5	mob other
+HpGP-ALG-005	#C4D6E5	mob other
+HpGP-ALG-003	#C4D6E5	mob other
+HpGP-ZAF-007	#C4D6E5	mob other
+HpGP-ZAF-006	#C4D6E5	mob other
+HpGP-JOR-002	#C4D6E5	mob other
+HpGP-TUR-004	#C4D6E5	mob other
+HpGP-SWT-013	#C4D6E5	mob other
+HpGP-IRN-003	#C4D6E5	mob other
+HpGP-LIT-002	#C4D6E5	mob other
+HpGP-SWE-014	#C4D6E5	mob other
+HpGP-CAN-017	#C4D6E5	mob other
+HpGP-CAN-014	#C4D6E5	mob other
+HpGP-ISL-004	#C4D6E5	mob other
+HpGP-ISL-008	#C4D6E5	mob other
+HpGP-SWE-006	#C4D6E5	mob other
+HpGP-TUR-002	#C4D6E5	mob other
+HpGP-LIT-032	#C4D6E5	mob other
+HpGP-LAT-007	#C4D6E5	mob other
+HpGP-LIT-004	#C4D6E5	mob other
+HpGP-LIT-031	#C4D6E5	mob other
+HpGP-LAT-036	#C4D6E5	mob other
+HpGP-LAT-011	#C4D6E5	mob other
+HpGP-BGR-010	#C4D6E5	mob other
+HpGP-LAT-029	#C4D6E5	mob other
+HpGP-NPL-013	#C4D6E5	mob other
+HpGP-KGZ-004	#C4D6E5	mob other
+HpGP-CAN-011	#C4D6E5	mob other
+HpGP-CAN-006	#C4D6E5	mob other
+HpGP-PER-138	#C4D6E5	mob other
+HpGP-MAL-021	#C4D6E5	mob other
+HpGP-KOR-021	#C4D6E5	mob other
+HpGP-CHN-004	#C4D6E5	mob other
+HpGP-KOR-001	#C4D6E5	mob other
+HpGP-KOR-044	#C4D6E5	mob other
+HpGP-KOR-050	#C4D6E5	mob other
+HpGP-KOR-118	#C4D6E5	mob other

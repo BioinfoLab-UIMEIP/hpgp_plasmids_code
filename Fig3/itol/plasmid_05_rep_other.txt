@@ -1,0 +1,50 @@
+DATASET_COLORSTRIP
+SEPARATOR TAB
+DATASET_LABEL	rep other
+COLOR	#000000
+COLOR_BRANCHES	0
+STRIP_WIDTH	30
+MARGIN	0
+BORDER_WIDTH	0
+LEGEND_TITLE	rep other
+LEGEND_SHAPES	1
+LEGEND_COLORS	#FFD1DC
+LEGEND_LABELS	rep other
+DATA
+p1HpGP-ISL-006	#FFD1DC	rep other
+p2HpGP-CAN-023	#FFD1DC	rep other
+p2HpGP-CHI-204	#FFD1DC	rep other
+p3HpGP-CAN-026	#FFD1DC	rep other
+p2HpGP-CAN-002	#FFD1DC	rep other
+pHpGP-CAN-011	#FFD1DC	rep other
+pHpGP-CAN-014	#FFD1DC	rep other
+pHpGP-IRN-009	#FFD1DC	rep other
+pHpGP-KOR-001	#FFD1DC	rep other
+pHpGP-COL-107	#FFD1DC	rep other
+pHpGP-SPA-017	#FFD1DC	rep other
+pHpGP-ISR-001	#FFD1DC	rep other
+pHpGP-MEX-006	#FFD1DC	rep other
+p1HpGP-CAN-026	#FFD1DC	rep other
+p2HpGP-CAN-026	#FFD1DC	rep other
+p2HpGP-ZAF-010	#FFD1DC	rep other
+pHpGP-TUR-017	#FFD1DC	rep other
+pHpGP-TUR-009	#FFD1DC	rep other
+pHpGP-SPA-001	#FFD1DC	rep other
+pHpGP-CAN-012	#FFD1DC	rep other
+pHpGP-CHN-004	#FFD1DC	rep other
+pHpGP-SPA-803	#FFD1DC	rep other
+pHpGP-TWN-017	#FFD1DC	rep other
+pHpGP-ZAF-004	#FFD1DC	rep other
+p1HpGP-ZAF-010	#FFD1DC	rep other
+p4HpGP-CAN-002	#FFD1DC	rep other
+pHpGP-LIT-010	#FFD1DC	rep other
+pHpGP-FRA-005	#FFD1DC	rep other
+pHpGP-SPA-805	#FFD1DC	rep other
+pHpGP-SPA-006	#FFD1DC	rep other
+pHpGP-COL-301	#FFD1DC	rep other
+pHpGP-SPA-402	#FFD1DC	rep other
+p2HpGP-SPA-019	#FFD1DC	rep other
+pHpGP-ITA-019	#FFD1DC	rep other
+pHpGP-SPA-015	#FFD1DC	rep other
+pHpGP-SPA-323	#FFD1DC	rep other
+pHpGP-POL-105	#FFD1DC	rep other
